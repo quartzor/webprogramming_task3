@@ -1,0 +1,45 @@
+body {
+  font-family: "Times New Roman", serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+.title {
+  color: #b25e00;
+}
+
+img {
+  max-width: 100%;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: .2s ease;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.hero-photo {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 12px;
+}
+
+body.dark-theme {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+body.dark-theme .navbar {
+  background-color: #1e293b !important;
+}
+
+body.dark-theme .nav-link {
+  color: #cbd5e1;
+}
+
+body.dark-theme .nav-link.active {
+  color: #ffffff;
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link href="bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+ <title>Контакты</title>
+</head>
+<body>
+ <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <div class="navbar-nav">
+      <a class="nav-link" href="index.html">Главная</a>
+      <a class="nav-link" href="about.html">О проекте</a>
+      <a class="nav-link active" href="contacts.html">Контакты</a>
+    </div>
+    <button id="theme" class="btn btn-outline-secondary">Тёмная тема</button>
+  </div>
+</nav>
+ <main class="container py-4">
+  <h1>Контакты</h1>
+  <p>Официальные страницы Kingdom Come: Deliverance II:</p>
+  <a class="btn btn-primary" href="https://store.steampowered.com/app/1771300/Kingdom_Come_Deliverance_II/">Steam проекта</a>
+  <a class="btn btn-primary" href="https://deepsilver.com">Официальный сайт проекта</a>
+  <h2 class="mt-4">Обратная связь</h2>
+<form id="feedbackForm">
+ <input name="name" class="form-control mb-2" placeholder="Имя">
+  <input name="email" class="form-control mb-2" placeholder="Email">
+  <textarea name="comment" class="form-control mb-2" placeholder="Комментарий"></textarea>
+  <button class="btn btn-primary">Отправить</button>
+</form>
+<p id="result" class="mt-2"></p>
+<h3 class="mt-4">Отзывы</h3>
+<ul id="feedbackList"></ul>
+ </main>
+ <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
